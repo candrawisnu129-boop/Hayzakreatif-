@@ -1,0 +1,1247 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hayzakreatif - Konveksi Kaos Custom & Sablon Jogja</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom Configuration & Animations -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            orange: '#FF6B00',
+                            orangeDark: '#E05E00',
+                            black: '#0A0A0A',
+                            darkGray: '#1A1A1A',
+                            lightGray: '#F5F5F7',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        outfit: ['Outfit', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .gradient-text {
+            background: linear-gradient(135deg, #FF6B00 0%, #FFA500 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .custom-shadow {
+            box-shadow: 0 10px 30px -10px rgba(255, 107, 0, 0.2);
+        }
+        /* Custom scrollbar for premium feel */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0A0A0A;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #FF6B00;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="bg-brand-lightGray font-sans text-brand-black antialiased overflow-x-hidden">
+
+    <!-- HEADER & NAVBAR -->
+    <header class="fixed top-0 left-0 w-full bg-brand-black/95 backdrop-blur-md text-white z-50 border-b border-brand-darkGray transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <div class="flex items-center gap-2">
+                    <div class="w-10 h-10 rounded-lg bg-brand-orange flex items-center justify-center font-outfit font-extrabold text-xl text-white transform rotate-3 hover:rotate-12 transition-transform duration-300">
+                        H
+                    </div>
+                    <div>
+                        <span class="font-outfit font-extrabold text-xl tracking-wider block">HAYZAKREATIF</span>
+                        <span class="text-[10px] text-gray-400 tracking-widest uppercase block -mt-1">Apparel & Merch</span>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center space-x-8 font-medium text-sm tracking-wide">
+                    <a href="#home" class="hover:text-brand-orange transition-colors">Home</a>
+                    <a href="#layanan" class="hover:text-brand-orange transition-colors">Layanan</a>
+                    <a href="#tentang" class="hover:text-brand-orange transition-colors">Tentang Kami</a>
+                    <a href="#portofolio" class="hover:text-brand-orange transition-colors">Portofolio</a>
+                    <a href="#faq" class="hover:text-brand-orange transition-colors">FAQ</a>
+                    <a href="#kontak" class="hover:text-brand-orange transition-colors">Kontak</a>
+                </nav>
+
+                <!-- Header CTA Button (Tegas & Oranye) -->
+                <div class="hidden lg:flex items-center gap-4">
+                    <a href="https://wa.me/6285640820153?text=Halo%20Hayzakreatif,%20saya%20tertarik%20untuk%20konsultasi%20desain%20dan%20pemesanan%20custom." target="_blank" 
+                       class="bg-brand-orange hover:bg-brand-orangeDark text-white px-5 py-2.5 rounded-full font-semibold text-sm transition-all duration-300 transform hover:-translate-y-0.5 custom-shadow flex items-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> Konsultasi Gratis
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="menu-btn" class="md:hidden text-white hover:text-brand-orange focus:outline-none transition-colors" aria-label="Toggle Menu">
+                    <i class="fa-solid fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Drawer Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-brand-black border-t border-brand-darkGray px-4 py-6 space-y-4 absolute w-full left-0 transition-all duration-300 shadow-2xl">
+            <a href="#home" class="block text-gray-300 hover:text-white hover:bg-brand-darkGray px-3 py-2 rounded-md font-medium transition-colors">Home</a>
+            <a href="#layanan" class="block text-gray-300 hover:text-white hover:bg-brand-darkGray px-3 py-2 rounded-md font-medium transition-colors">Layanan</a>
+            <a href="#tentang" class="block text-gray-300 hover:text-white hover:bg-brand-darkGray px-3 py-2 rounded-md font-medium transition-colors">Tentang Kami</a>
+            <a href="#portofolio" class="block text-gray-300 hover:text-white hover:bg-brand-darkGray px-3 py-2 rounded-md font-medium transition-colors">Portofolio</a>
+            <a href="#faq" class="block text-gray-300 hover:text-white hover:bg-brand-darkGray px-3 py-2 rounded-md font-medium transition-colors">FAQ</a>
+            <a href="#kontak" class="block text-gray-300 hover:text-white hover:bg-brand-darkGray px-3 py-2 rounded-md font-medium transition-colors">Kontak</a>
+            <div class="pt-4 border-t border-brand-darkGray">
+                <a href="https://wa.me/6285640820153?text=Halo%20Hayzakreatif,%20saya%20tertarik%20untuk%20konsultasi%20desain%20dan%20pemesanan%20custom." target="_blank" 
+                   class="w-full bg-brand-orange hover:bg-brand-orangeDark text-white py-3 rounded-full font-semibold text-center transition-colors flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-lg"></i> Konsultasi Gratis
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="relative bg-brand-black text-white pt-32 pb-24 md:pt-44 md:pb-36 overflow-hidden">
+        <!-- Background Grid Effect & Radial Oranye -->
+        <div class="absolute inset-0 bg-[linear-gradient(to_right,#1f1f1f_1px,transparent_1px),linear-gradient(to_bottom,#1f1f1f_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)] opacity-30"></div>
+        <div class="absolute top-1/4 left-1/2 -translate-x-1/2 w-[350px] h-[350px] md:w-[600px] md:h-[600px] bg-brand-orange/15 rounded-full blur-[100px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Hero Left: Copywriting utama -->
+                <div class="lg:col-span-7 space-y-6 md:space-y-8 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 bg-brand-darkGray border border-brand-orange/30 px-4 py-2 rounded-full text-xs md:text-sm font-semibold tracking-wide text-brand-orange transform hover:scale-105 transition-transform duration-300">
+                        <span class="w-2.5 h-2.5 rounded-full bg-brand-orange animate-ping"></span>
+                        Konveksi Jogja #1 Bisa Satuan & Partai
+                    </div>
+                    
+                    <h1 class="font-outfit font-extrabold text-4xl sm:text-5xl lg:text-6xl tracking-tight leading-tight">
+                        Butuh Kaos Custom Berkualitas? <br class="hidden sm:inline">
+                        <span class="gradient-text">Hayza Apparel</span> Solusinya!
+                    </h1>
+                    
+                    <p class="text-gray-300 text-base sm:text-lg md:text-xl max-w-2xl mx-auto lg:mx-0 font-light leading-relaxed">
+                        Sablon berkualitas, desain bebas, produksi cepat. Melayani custom kaos, seragam komunitas/kantor, dan merchandise premium dengan pelayanan fast-respon. Cocok untuk komunitas, UMKM, dan event!
+                    </p>
+
+                    <!-- CTA Buttons (Pesan Utama & Penunjang) -->
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start items-center">
+                        <a href="https://wa.me/6285640820153?text=Halo%20Hayzakreatif,%20saya%20ingin%20memesan%20custom%20apparel.%20Bisa%20bantu%20jelaskan%20prosesnya%3F" target="_blank" 
+                           class="w-full sm:w-auto bg-brand-orange hover:bg-brand-orangeDark text-white px-8 py-4 rounded-full font-bold text-base transition-all duration-300 shadow-lg hover:shadow-brand-orange/30 transform hover:-translate-y-1 flex items-center justify-center gap-3">
+                            <i class="fa-brands fa-whatsapp text-xl"></i> Pesan Sekarang via WhatsApp
+                        </a>
+                        <a href="#layanan" 
+                           class="w-full sm:w-auto bg-transparent border-2 border-white/20 hover:border-brand-orange text-white hover:text-brand-orange px-8 py-4 rounded-full font-bold text-base transition-all duration-300 flex items-center justify-center gap-2">
+                            Lihat Katalog <i class="fa-solid fa-arrow-right text-sm"></i>
+                        </a>
+                    </div>
+
+                    <!-- Trust Indicators / Social Proof -->
+                    <div class="pt-6 border-t border-brand-darkGray grid grid-cols-3 gap-4 max-w-md mx-auto lg:mx-0">
+                        <div>
+                            <span class="block font-outfit font-bold text-2xl sm:text-3xl text-brand-orange">100%</span>
+                            <span class="text-xs text-gray-400">Garansi Kualitas</span>
+                        </div>
+                        <div>
+                            <span class="block font-outfit font-bold text-2xl sm:text-3xl text-brand-orange">Fast</span>
+                            <span class="text-xs text-gray-400">Respon & Kerja</span>
+                        </div>
+                        <div>
+                            <span class="block font-outfit font-bold text-2xl sm:text-3xl text-brand-orange">Bisa</span>
+                            <span class="text-xs text-gray-400">Order Satuan</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Right: Interactive Visual Mockups -->
+                <div class="lg:col-span-5 relative flex justify-center">
+                    <div class="relative w-72 h-72 sm:w-96 sm:h-96 bg-brand-darkGray rounded-3xl border border-brand-orange/20 overflow-hidden flex items-center justify-center custom-shadow">
+                        <!-- Neon Light Effect -->
+                        <div class="absolute inset-0 bg-gradient-to-tr from-brand-orange/10 via-transparent to-brand-orange/20"></div>
+                        
+                        <!-- Premium Vector Tee Mockup with Interactive Apparel badges -->
+                        <div class="z-10 text-center space-y-4">
+                            <!-- Custom SVG Kaos Mockup -->
+                            <svg class="w-48 h-48 mx-auto text-white fill-current hover:text-brand-orange transition-colors duration-500 cursor-pointer" viewBox="0 0 24 24">
+                                <path d="M18,2H14.88c-0.21-0.78-0.92-1.35-1.77-1.35c-0.85,0-1.56,0.57-1.77,1.35H8.22C6.99,2.02,6,3.01,6,4.24V7c0,1.1,0.9,2,2,2h0.59l-0.53,4.19C7.81,15.11,9.7,17,12,17s4.19-1.89,3.94-3.81L15.41,9H16c1.1,0,2-0.9,2-2V4.24C18,3.01,17.01,2.02,18,2z M12,15c-1.1,0-2-0.9-2-2c0-1.1,0.9-2,2-2s2,0.9,2,2C14,14.1,13.1,15,12,15z" />
+                                <path d="M4.5,6H3C1.9,6,1,6.9,1,8v4c0,1.1,0.9,2,2,2h0.5L4.5,6z" />
+                                <path d="M19.5,6h1.5c1.1,0,2,0.9,2,2v4c0,1.1-0.9,2-2,2h-0.5L19.5,6z" />
+                            </svg>
+                            <span class="inline-block bg-brand-orange/25 text-brand-orange px-3 py-1 rounded-full text-xs font-bold tracking-widest uppercase">
+                                Custom Vendor #1
+                            </span>
+                        </div>
+
+                        <!-- Floating Badge 1 -->
+                        <div class="absolute top-6 left-6 bg-brand-black/90 border border-brand-darkGray p-3 rounded-2xl flex items-center gap-2 transform -rotate-3 animate-bounce">
+                            <span class="text-xl">👕</span>
+                            <div>
+                                <span class="block text-[10px] text-gray-400 font-semibold">BAHAN PREMIUM</span>
+                                <span class="block text-xs font-bold text-white">Cotton Combed 30s</span>
+                            </div>
+                        </div>
+
+                        <!-- Floating Badge 2 -->
+                        <div class="absolute bottom-8 right-4 bg-brand-black/90 border border-brand-darkGray p-3 rounded-2xl flex items-center gap-2 transform rotate-6">
+                            <span class="text-xl">🎨</span>
+                            <div>
+                                <span class="block text-[10px] text-gray-400 font-semibold">SABLON AWET</span>
+                                <span class="block text-xs font-bold text-white">DTF & Plastisol</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- USP / KEUNGGULAN SECTION -->
+    <section class="py-16 bg-white border-y border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- Point 1 -->
+                <div class="flex items-start gap-4">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-orange/10 flex items-center justify-center text-brand-orange shrink-0">
+                        <i class="fa-solid fa-bolt text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-outfit font-bold text-lg">Proses Kilat</h3>
+                        <p class="text-sm text-gray-600 mt-1">Kami memahami waktu Anda berharga. Pengerjaan cepat dengan jadwal presisi.</p>
+                    </div>
+                </div>
+                <!-- Point 2 -->
+                <div class="flex items-start gap-4">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-orange/10 flex items-center justify-center text-brand-orange shrink-0">
+                        <i class="fa-solid fa-shirt text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-outfit font-bold text-lg">Bisa Satuan</h3>
+                        <p class="text-sm text-gray-600 mt-1">Ingin punya kaos berdesain sendiri? Pesan satu saja, tetap kami layani sepenuh hati.</p>
+                    </div>
+                </div>
+                <!-- Point 3 -->
+                <div class="flex items-start gap-4">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-orange/10 flex items-center justify-center text-brand-orange shrink-0">
+                        <i class="fa-solid fa-gem text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-outfit font-bold text-lg">Bahan Premium</h3>
+                        <p class="text-sm text-gray-600 mt-1">Hanya menggunakan bahan kaos combed terbaik, adem, dan sablon awet anti pecah.</p>
+                    </div>
+                </div>
+                <!-- Point 4 -->
+                <div class="flex items-start gap-4">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-orange/10 flex items-center justify-center text-brand-orange shrink-0">
+                        <i class="fa-solid fa-headset text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-outfit font-bold text-lg">Respon Cepat</h3>
+                        <p class="text-sm text-gray-600 mt-1">Tanya-tanya desain, penawaran harga, langsung kami balas lewat CS WhatsApp yang ramah.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LAYANAN & PRODUK SECTION -->
+    <section id="layanan" class="py-24 bg-brand-lightGray">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Section Title -->
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="text-xs uppercase font-extrabold tracking-widest text-brand-orange bg-brand-orange/10 px-3 py-1.5 rounded-full">Katalog Custom Kami</span>
+                <h2 class="font-outfit font-extrabold text-3xl sm:text-4xl lg:text-5xl">Produk & Layanan Terbaik</h2>
+                <p class="text-gray-600 font-light text-base sm:text-lg">Sesuaikan kebutuhan apparel komunitamu atau merchandise promosi bisnismu menggunakan kualitas material pilihan.</p>
+            </div>
+
+            <!-- Layanan Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Layanan 1: Kaos Custom -->
+                <div class="bg-white rounded-3xl overflow-hidden border border-gray-100 hover:border-brand-orange/50 transition-all duration-300 transform hover:-translate-y-2 group">
+                    <div class="relative h-64 bg-gray-100 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=600&q=80" alt="Kaos Custom Hayzakreatif" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" onerror="this.src='https://placehold.co/600x400/FF6B00/FFFFFF?text=Kaos+Custom'">
+                        <div class="absolute top-4 left-4 bg-brand-orange text-white text-xs font-bold px-3 py-1 rounded-full">Bestseller</div>
+                    </div>
+                    <div class="p-8 space-y-4">
+                        <h3 class="font-outfit font-bold text-2xl group-hover:text-brand-orange transition-colors">Kaos Custom</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">Kaos berdesain custom premium untuk kebutuhan santai, event, kelas, atau distro. Tersedia berbagai ketebalan kain Cotton Combed (20s, 24s, 30s).</p>
+                        <ul class="text-xs text-gray-500 space-y-2 pt-2 border-t border-gray-100">
+                            <li><i class="fa-solid fa-check text-brand-orange mr-2"></i>Bisa Custom Satuan & Partai</li>
+                            <li><i class="fa-solid fa-check text-brand-orange mr-2"></i>Pilihan Pola Lengan Pendek / Panjang</li>
+                            <li><i class="fa-solid fa-check text-brand-orange mr-2"></i>Kualitas Jahit Rantai Standar Distro</li>
+                        </ul>
+                        <div class="pt-4 flex items-center justify-between">
+                            <span class="text-xs text-gray-400">Mulai dari</span>
+                            <span class="font-outfit font-extrabold text-xl text-brand-orange">Rp 55.000<span class="text-xs font-normal text-gray-500">/pcs</span></span>
+                        </div>
+                        <a href="https://wa.me/6285640820153?text=Halo%20Hayzakreatif,%20saya%20ingin%20tanya%20harga%20dan%20pesan%20Kaos%20Custom." target="_blank" 
+                           class="w-full mt-4 bg-brand-black hover:bg-brand-orange text-white py-3 rounded-2xl font-bold text-sm transition-colors flex items-center justify-center gap-2">
+                            Pesan Kaos Custom <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Layanan 2: Sablon Kaos -->
+                <div class="bg-white rounded-3xl overflow-hidden border border-gray-100 hover:border-brand-orange/50 transition-all duration-300 transform hover:-translate-y-2 group">
+                    <div class="relative h-64 bg-gray-100 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1513346038380-2a83b44599be?auto=format&fit=crop&w=600&q=80" alt="Sablon Kaos Jogja" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" onerror="this.src='https://placehold.co/600x400/FF6B00/FFFFFF?text=Sablon+Kaos'">
+                        <div class="absolute top-4 left-4 bg-brand-black text-white text-xs font-bold px-3 py-1 rounded-full">Kualitas Sablon</div>
+                    </div>
+                    <div class="p-8 space-y-4">
+                        <h3 class="font-outfit font-bold text-2xl group-hover:text-brand-orange transition-colors">Sablon Kaos</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">Jasa sablon kaos profesional menggunakan teknologi sablon DTF (Direct Transfer Film) berkualitas tinggi yang lentur, serta sablon manual plastisol super presisi.</p>
+                        <ul class="text-xs text-gray-500 space-y-2 pt-2 border-t border-gray-100">
+                            <li><i class="fa-solid fa-check text-brand-orange mr-2"></i>Sablon DTF & Manual Plastisol</li>
+                            <li><i class="fa-solid fa-check text-brand-orange mr-2"></i>Warna Tajam & Detail Presisi Tinggi</li>
+                            <li><i class="fa-solid fa-check text-brand-orange mr-2"></i>Tahan Cuci Berkali-kali, Anti Pecah</li>
+                        </ul>
+                        <div class="pt-4 flex items-center justify-between">
+                            <span class="text-xs text-gray-400">Mulai dari</span>
+                            <span class="font-outfit font-extrabold text-xl text-brand-orange">Rp 15.000<span class="text-xs font-normal text-gray-500">/sablon</span></span>
+                        </div>
+                        <a href="https://wa.me/6285640820153?text=Halo%20Hayzakreatif,%20saya%20ingin%20tanya%20jasa%20Sablon%20Kaos." target="_blank" 
+                           class="w-full mt-4 bg-brand-black hover:bg-brand-orange text-white py-3 rounded-2xl font-bold text-sm transition-colors flex items-center justify-center gap-2">
+                            Tanya Jasa Sablon <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Layanan 3: Seragam Komunitas & Kantor -->
+                <div class="bg-white rounded-3xl overflow-hidden border border-gray-100 hover:border-brand-orange/50 transition-all duration-300 transform hover:-translate-y-2 group">
+                    <div class="relative h-64 bg-gray-100 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=600&q=80" alt="Seragam Kantor Hayzakreatif" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" onerror="this.src='https://placehold.co/600x400/FF6B00/FFFFFF?text=Seragam+Custom'">
+                        <div class="absolute top-4 left-4 bg-brand-orange text-white text-xs font-bold px-3 py-1 rounded-full">Partai & Instansi</div>
+                    </div>
+                    <div class="p-8 space-y-4">
+                        <h3 class="font-outfit font-bold text-2xl group-hover:text-brand-orange transition-colors">Seragam</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">Produksi PDH, PDL, polo shirt, kemeja kerja, kemeja angkatan, jas almamater untuk komunitas, dinas, instansi, UMKM maupun korporat besar.</p>
+                        <ul class="text-xs text-gray-500 space-y-2 pt-2 border-t border-gray-100">
+                            <li><i class="fa-solid fa-check text-brand-orange mr-2"></i>Bahan Amerikan Drill, Toyobo, dll</li>
+                            <li><i class="fa-solid fa-check text-brand-orange mr-2"></i>Bordir Komputer Rapi & Awet</li>
+                            <li><i class="fa-solid fa-check text-brand-orange mr-2"></i>Custom Pola & Kombinasi Warna</li>
+                        </ul>
+                        <div class="pt-4 flex items-center justify-between">
+                            <span class="text-xs text-gray-400">Mulai dari</span>
+                            <span class="font-outfit font-extrabold text-xl text-brand-orange">Rp 85.000<span class="text-xs font-normal text-gray-500">/pcs</span></span>
+                        </div>
+                        <a href="https://wa.me/6285640820153?text=Halo%20Hayzakreatif,%20saya%20ingin%20tanya%20dan%20buat%20Seragam%20Instansi/Komunitas." target="_blank" 
+                           class="w-full mt-4 bg-brand-black hover:bg-brand-orange text-white py-3 rounded-2xl font-bold text-sm transition-colors flex items-center justify-center gap-2">
+                            Pesan Seragam <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Layanan 4: Mug Custom -->
+                <div class="bg-white rounded-3xl overflow-hidden border border-gray-100 hover:border-brand-orange/50 transition-all duration-300 transform hover:-translate-y-2 group">
+                    <div class="relative h-64 bg-gray-100 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=600&q=80" alt="Mug Custom Premium" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" onerror="this.src='https://placehold.co/600x400/FF6B00/FFFFFF?text=Mug+Custom'">
+                        <div class="absolute top-4 left-4 bg-black text-white text-xs font-bold px-3 py-1 rounded-full">Merchandise</div>
+                    </div>
+                    <div class="p-8 space-y-4">
+                        <h3 class="font-outfit font-bold text-2xl group-hover:text-brand-orange transition-colors">Mug Custom</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">Mug keramik sablon berkualitas tinggi yang sangat cocok digunakan untuk souvenir pernikahan, merchandise seminar, kado, branding kantor, maupun kebutuhan cafe.</p>
+                        <ul class="text-xs text-gray-500 space-y-2 pt-2 border-t border-gray-100">
+                            <li><i class="fa-solid fa-check text-brand-orange mr-2"></i>Bahan Keramik SNI Putih Bersih</li>
+                            <li><i class="fa-solid fa-check text-brand-orange mr-2"></i>Cetak Sublimasi Full Color</li>
+                            <li><i class="fa-solid fa-check text-brand-orange mr-2"></i>Sudah Termasuk Box Kemasan</li>
+                        </ul>
+                        <div class="pt-4 flex items-center justify-between">
+                            <span class="text-xs text-gray-400">Mulai dari</span>
+                            <span class="font-outfit font-extrabold text-xl text-brand-orange">Rp 12.000<span class="text-xs font-normal text-gray-500">/pcs</span></span>
+                        </div>
+                        <a href="https://wa.me/6285640820153?text=Halo%20Hayzakreatif,%20saya%20ingin%20tanya%20dan%20pesan%20Mug%20Custom." target="_blank" 
+                           class="w-full mt-4 bg-brand-black hover:bg-brand-orange text-white py-3 rounded-2xl font-bold text-sm transition-colors flex items-center justify-center gap-2">
+                            Pesan Mug <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Layanan 5: Merchandise Premium -->
+                <div class="bg-white rounded-3xl overflow-hidden border border-gray-100 hover:border-brand-orange/50 transition-all duration-300 transform hover:-translate-y-2 group">
+                    <div class="relative h-64 bg-gray-100 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=600&q=80" alt="Merchandise Tote Bag Hayzakreatif" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" onerror="this.src='https://placehold.co/600x400/FF6B00/FFFFFF?text=Tote+Bag+Custom'">
+                        <div class="absolute top-4 left-4 bg-brand-orange text-white text-xs font-bold px-3 py-1 rounded-full">Best Value</div>
+                    </div>
+                    <div class="p-8 space-y-4">
+                        <h3 class="font-outfit font-bold text-2xl group-hover:text-brand-orange transition-colors">Merchandise Custom</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">Pilihan souvenir lengkap seperti tote bag kanvas/blacu, pin, gantungan kunci, payung, tumbler premium untuk keperluan promosi marketing brand Anda.</p>
+                        <ul class="text-xs text-gray-500 space-y-2 pt-2 border-t border-gray-100">
+                            <li><i class="fa-solid fa-check text-brand-orange mr-2"></i>Tote Bag Kanvas / Drill Kuat</li>
+                            <li><i class="fa-solid fa-check text-brand-orange mr-2"></i>Tumbler Grafir / Sablon</li>
+                            <li><i class="fa-solid fa-check text-brand-orange mr-2"></i>Souvenir Event Siap Pakai</li>
+                        </ul>
+                        <div class="pt-4 flex items-center justify-between">
+                            <span class="text-xs text-gray-400">Mulai dari</span>
+                            <span class="font-outfit font-extrabold text-xl text-brand-orange">Rp 8.000<span class="text-xs font-normal text-gray-500">/pcs</span></span>
+                        </div>
+                        <a href="https://wa.me/6285640820153?text=Halo%20Hayzakreatif,%20saya%20ingin%20tanya%20layanan%20Merchandise/ToteBag%20Custom." target="_blank" 
+                           class="w-full mt-4 bg-brand-black hover:bg-brand-orange text-white py-3 rounded-2xl font-bold text-sm transition-colors flex items-center justify-center gap-2">
+                            Pesan Merchandise <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Layanan 6: Paket Bundle Komunitas (Unik & Menarik) -->
+                <div class="bg-brand-black text-white rounded-3xl overflow-hidden border border-brand-orange/40 hover:border-brand-orange transition-all duration-300 transform hover:-translate-y-2 group flex flex-col justify-between">
+                    <div class="p-8 space-y-6">
+                        <span class="inline-block bg-brand-orange/20 text-brand-orange text-xs font-extrabold px-3 py-1.5 rounded-full uppercase tracking-wider">🌟 Penawaran Spesial</span>
+                        <h3 class="font-outfit font-bold text-2xl text-white">Paket Event & Komunitas</h3>
+                        <p class="text-sm text-gray-400 leading-relaxed">
+                            Bikin event kamu lebih berkesan dengan paket bundle spesial yang berisi Kaos Custom + Tote Bag + Mug Event. Harga jauh lebih murah, kualitas super eksklusif, pengerjaan cepat!
+                        </p>
+                        <div class="space-y-3 bg-brand-darkGray/50 p-4 rounded-2xl border border-brand-darkGray">
+                            <div class="flex justify-between items-center">
+                                <span class="text-xs text-gray-300">Min. Order:</span>
+                                <span class="text-xs font-bold text-white">24 Paket</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="text-xs text-gray-300">Free Benefit:</span>
+                                <span class="text-xs font-bold text-brand-orange">Gratis Desain Premium</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-8 pt-0">
+                        <a href="https://wa.me/6285640820153?text=Halo%20Hayzakreatif,%20saya%20tertarik%20dengan%20Paket%20Event%20&%20Komunitas.%20Minta%20info%20detailnya." target="_blank" 
+                           class="w-full bg-brand-orange hover:bg-brand-orangeDark text-white py-3 rounded-2xl font-bold text-sm transition-all duration-300 text-center flex items-center justify-center gap-2">
+                            <i class="fa-brands fa-whatsapp"></i> Ambil Paket Promo
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- TENTANG KAMI SECTION -->
+    <section id="tentang" class="py-24 bg-white relative overflow-hidden">
+        <!-- Background Accent Decorative Shape -->
+        <div class="absolute -bottom-36 -left-36 w-96 h-96 bg-brand-orange/5 rounded-full blur-[100px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left: Text Story & Mission -->
+                <div class="lg:col-span-6 space-y-6">
+                    <span class="text-xs uppercase font-extrabold tracking-widest text-brand-orange bg-brand-orange/10 px-3 py-1.5 rounded-full">Kenali Lebih Dekat</span>
+                    <h2 class="font-outfit font-extrabold text-3xl sm:text-4xl lg:text-5xl leading-tight">Mengenal Hayza Apparel (Hayzakreatif)</h2>
+                    
+                    <p class="text-gray-700 text-base leading-relaxed">
+                        <strong>Hayza Apparel</strong> adalah usaha konveksi terpercaya yang berlokasi di Berbah, Sleman, Yogyakarta. Kami fokus bergerak di bidang industri apparel kreatif khususnya konveksi kaos, sablon berkualitas, pembuatan kemeja seragam kerja/komunitas, serta merchandise visual promosi.
+                    </p>
+                    
+                    <p class="text-gray-700 text-base leading-relaxed">
+                        Kami berdiri dengan komitmen penuh untuk memberikan hasil produksi terbaik. Bagi kami, setiap potong pakaian adalah media berekspresi sekaligus representasi dari citra diri komunitas atau perusahaan Anda. Oleh karena itu, ketepatan detail desain, presisi jahitan, kualitas bahan, dan ketepatan waktu pengerjaan menjadi prioritas yang kami pegang teguh.
+                    </p>
+
+                    <!-- Features/Commitment Points -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4">
+                        <div class="flex items-center gap-3">
+                            <div class="w-8 h-8 rounded-full bg-brand-orange/10 flex items-center justify-center text-brand-orange">
+                                <i class="fa-solid fa-medal text-sm"></i>
+                            </div>
+                            <span class="text-sm font-semibold text-gray-800">Garansi Kepuasan Pelanggan</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-8 h-8 rounded-full bg-brand-orange/10 flex items-center justify-center text-brand-orange">
+                                <i class="fa-solid fa-truck text-sm"></i>
+                            </div>
+                            <span class="text-sm font-semibold text-gray-800">Siap Kirim ke Seluruh Indonesia</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-8 h-8 rounded-full bg-brand-orange/10 flex items-center justify-center text-brand-orange">
+                                <i class="fa-solid fa-palette text-sm"></i>
+                            </div>
+                            <span class="text-sm font-semibold text-gray-800">Bantuan Konsultasi Desain</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-8 h-8 rounded-full bg-brand-orange/10 flex items-center justify-center text-brand-orange">
+                                <i class="fa-solid fa-receipt text-sm"></i>
+                            </div>
+                            <span class="text-sm font-semibold text-gray-800">Penawaran Harga Transparan</span>
+                        </div>
+                    </div>
+
+                    <div class="pt-6">
+                        <a href="#kontak" class="inline-flex items-center gap-2 bg-brand-black hover:bg-brand-orange text-white px-6 py-3.5 rounded-2xl font-bold text-sm transition-colors duration-300">
+                            Hubungi Tim Kami <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right: Stats & Photo Showcase -->
+                <div class="lg:col-span-6 relative">
+                    <!-- Overlapping Images Grid or Visual Card -->
+                    <div class="bg-brand-black p-8 sm:p-12 rounded-3xl text-white relative overflow-hidden custom-shadow">
+                        <!-- Neon Circle background in card -->
+                        <div class="absolute -top-12 -right-12 w-48 h-48 bg-brand-orange/20 rounded-full blur-3xl"></div>
+                        
+                        <h3 class="font-outfit font-extrabold text-2xl sm:text-3xl mb-4">Kenapa Memilih Kami?</h3>
+                        <p class="text-gray-400 text-sm mb-8">Berikut adalah gambaran ringkas dedikasi layanan yang siap kami berikan untuk pesanan Anda.</p>
+                        
+                        <div class="space-y-6">
+                            <!-- Progress 1 -->
+                            <div class="space-y-2">
+                                <div class="flex justify-between text-xs font-bold uppercase tracking-wider">
+                                    <span>Presisi Sablon & Warna</span>
+                                    <span class="text-brand-orange">99%</span>
+                                </div>
+                                <div class="w-full bg-brand-darkGray h-2.5 rounded-full overflow-hidden">
+                                    <div class="bg-brand-orange h-full rounded-full" style="width: 99%"></div>
+                                </div>
+                            </div>
+
+                            <!-- Progress 2 -->
+                            <div class="space-y-2">
+                                <div class="flex justify-between text-xs font-bold uppercase tracking-wider">
+                                    <span>Ketepatan Waktu Produksi</span>
+                                    <span class="text-brand-orange">95%</span>
+                                </div>
+                                <div class="w-full bg-brand-darkGray h-2.5 rounded-full overflow-hidden">
+                                    <div class="bg-brand-orange h-full rounded-full" style="width: 95%"></div>
+                                </div>
+                            </div>
+
+                            <!-- Progress 3 -->
+                            <div class="space-y-2">
+                                <div class="flex justify-between text-xs font-bold uppercase tracking-wider">
+                                    <span>Kepuasan & Repeat Order</span>
+                                    <span class="text-brand-orange">98%</span>
+                                </div>
+                                <div class="w-full bg-brand-darkGray h-2.5 rounded-full overflow-hidden">
+                                    <div class="bg-brand-orange h-full rounded-full" style="width: 98%"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Fun Fact Bottom -->
+                        <div class="mt-8 pt-8 border-t border-brand-darkGray flex items-center gap-4">
+                            <span class="text-4xl">📍</span>
+                            <div>
+                                <span class="block text-xs text-gray-400">Workshop Produksi</span>
+                                <span class="block text-sm font-bold text-white">Berbah, Sleman, D.I. Yogyakarta</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERACTIVE ORDER FORM / LIVE ESTIMATOR -->
+    <section class="py-24 bg-brand-black text-white relative">
+        <div class="absolute inset-0 bg-[linear-gradient(to_right,#1f1f1f_1px,transparent_1px),linear-gradient(to_bottom,#1f1f1f_1px,transparent_1px)] bg-[size:3rem_3rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_50%,#000_70%,transparent_100%)] opacity-20"></div>
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            
+            <div class="text-center mb-12 space-y-4">
+                <span class="text-xs uppercase font-extrabold tracking-widest text-brand-orange bg-brand-orange/20 px-3 py-1.5 rounded-full">Hitung Cepat & Pesan</span>
+                <h2 class="font-outfit font-extrabold text-3xl sm:text-4xl">Kalkulator Estimasi Pemesanan</h2>
+                <p class="text-gray-400 text-sm sm:text-base max-w-xl mx-auto">Pilih jenis produk, jumlah pesanan, dan dapatkan perkiraan biaya serta langsung kirim detail pesanan ke CS WhatsApp kami.</p>
+            </div>
+
+            <!-- Kalkulator Card -->
+            <div class="bg-brand-darkGray border border-brand-orange/20 rounded-3xl p-6 sm:p-10 shadow-2xl">
+                <form id="orderCalcForm" class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <!-- Jenis Produk -->
+                        <div>
+                            <label for="prodSelect" class="block text-sm font-semibold text-gray-300 mb-2">Pilih Jenis Produk</label>
+                            <select id="prodSelect" class="w-full bg-brand-black border border-brand-orange/20 rounded-xl px-4 py-3.5 text-white focus:outline-none focus:border-brand-orange transition-colors">
+                                <option value="Kaos Custom" data-price="55000">Kaos Custom (Mulai Rp 55.000)</option>
+                                <option value="Sablon Saja" data-price="15000">Sablon Kaos Saja (Mulai Rp 15.000)</option>
+                                <option value="Seragam / PDH" data-price="85000">Seragam / PDH (Mulai Rp 85.000)</option>
+                                <option value="Mug Custom" data-price="12000">Mug Custom (Mulai Rp 12.000)</option>
+                                <option value="Merchandise / Tote Bag" data-price="15000">Tote Bag Premium (Mulai Rp 15.000)</option>
+                            </select>
+                        </div>
+
+                        <!-- Jumlah / Qty -->
+                        <div>
+                            <label for="prodQty" class="block text-sm font-semibold text-gray-300 mb-2">Jumlah Pesanan (Pcs)</label>
+                            <input type="number" id="prodQty" min="1" value="24" class="w-full bg-brand-black border border-brand-orange/20 rounded-xl px-4 py-3.5 text-white focus:outline-none focus:border-brand-orange transition-colors">
+                            <span class="text-[11px] text-gray-400 mt-1 block">Semakin banyak pesanan, diskon semakin besar!</span>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <!-- Pilihan Sablon / Variasi -->
+                        <div>
+                            <label for="variationSelect" class="block text-sm font-semibold text-gray-300 mb-2">Tipe Sablon / Bordir</label>
+                            <select id="variationSelect" class="w-full bg-brand-black border border-brand-orange/20 rounded-xl px-4 py-3.5 text-white focus:outline-none focus:border-brand-orange transition-colors">
+                                <option value="DTF Premium">DTF (Direct Transfer Film) Premium</option>
+                                <option value="Plastisol Manual">Sablon Manual Plastisol</option>
+                                <option value="Bordir Komputer">Bordir Komputer</option>
+                                <option value="Cetak Sublim">Sublimasi Premium</option>
+                            </select>
+                        </div>
+
+                        <!-- Keterangan Desain -->
+                        <div>
+                            <label for="designDetail" class="block text-sm font-semibold text-gray-300 mb-2">Detail Catatan Desain</label>
+                            <input type="text" id="designDetail" placeholder="Contoh: Sablon depan dada A4, kaos hitam" class="w-full bg-brand-black border border-brand-orange/20 rounded-xl px-4 py-3.5 text-white focus:outline-none focus:border-brand-orange transition-colors">
+                        </div>
+                    </div>
+
+                    <!-- Perhitungan Output Interaktif -->
+                    <div class="p-6 bg-brand-black rounded-2xl border border-brand-darkGray flex flex-col sm:flex-row justify-between items-center gap-4">
+                        <div>
+                            <span class="text-xs text-gray-400 uppercase tracking-wider block">Estimasi Total Biaya</span>
+                            <span id="estimatedTotal" class="text-3xl font-outfit font-extrabold text-brand-orange">Rp 1.320.000</span>
+                            <span class="text-[10px] text-gray-400 block mt-1">*Harga dapat berubah sesuai tingkat kerumitan desain.</span>
+                        </div>
+                        <button type="button" onclick="sendOrderWhatsApp()" class="w-full sm:w-auto bg-brand-orange hover:bg-brand-orangeDark text-white px-8 py-4 rounded-xl font-bold transition-all duration-300 transform hover:-translate-y-0.5 custom-shadow flex items-center justify-center gap-3">
+                            <i class="fa-brands fa-whatsapp text-xl"></i> Kirim Estimasi via WA
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTOFOLIO SECTION -->
+    <section id="portofolio" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Section Title -->
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="text-xs uppercase font-extrabold tracking-widest text-brand-orange bg-brand-orange/10 px-3 py-1.5 rounded-full">Hasil Karya Kami</span>
+                <h2 class="font-outfit font-extrabold text-3xl sm:text-4xl lg:text-5xl">Portofolio Produksi</h2>
+                <p class="text-gray-600 font-light text-base sm:text-lg">Intip beberapa proyek kaos custom, seragam, dan merchandise yang telah berhasil kami kerjakan untuk kepuasan pelanggan.</p>
+            </div>
+
+            <!-- Portfolio Filter Buttons -->
+            <div class="flex flex-wrap justify-center gap-3 mb-12">
+                <button onclick="filterPortfolio('all')" class="port-filter-btn px-5 py-2.5 rounded-full text-sm font-bold bg-brand-black text-white transition-all duration-300">Semua</button>
+                <button onclick="filterPortfolio('kaos')" class="port-filter-btn px-5 py-2.5 rounded-full text-sm font-bold bg-brand-lightGray text-gray-600 hover:bg-brand-orange hover:text-white transition-all duration-300">Kaos Custom</button>
+                <button onclick="filterPortfolio('seragam')" class="port-filter-btn px-5 py-2.5 rounded-full text-sm font-bold bg-brand-lightGray text-gray-600 hover:bg-brand-orange hover:text-white transition-all duration-300">Seragam / PDH</button>
+                <button onclick="filterPortfolio('merch')" class="port-filter-btn px-5 py-2.5 rounded-full text-sm font-bold bg-brand-lightGray text-gray-600 hover:bg-brand-orange hover:text-white transition-all duration-300">Merchandise</button>
+                <button onclick="filterPortfolio('beforeafter')" class="port-filter-btn px-5 py-2.5 rounded-full text-sm font-bold bg-brand-lightGray text-gray-600 hover:bg-brand-orange hover:text-white transition-all duration-300">Before-After Desain</button>
+            </div>
+
+            <!-- Portfolio Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="portfolioGrid">
+                
+                <!-- Port 1: Kaos -->
+                <div class="portfolio-item kaos bg-brand-lightGray rounded-3xl overflow-hidden group border border-gray-100 transition-all duration-300">
+                    <div class="relative overflow-hidden h-72">
+                        <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=600&q=80" alt="Kaos Komunitas Motor Jogja" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='https://placehold.co/600x400/000000/FFFFFF?text=Kaos+Komunitas'">
+                        <div class="absolute inset-0 bg-brand-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6 text-white">
+                            <span class="text-xs text-brand-orange uppercase font-bold tracking-wider mb-1">Kaos Custom</span>
+                            <h4 class="font-outfit font-bold text-lg">Kaos Komunitas Motor Jogja</h4>
+                            <p class="text-xs text-gray-300 mt-2">Cotton Combed 30s Reaktif dengan Sablon Plastisol berkualitas tinggi.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Port 2: Seragam -->
+                <div class="portfolio-item seragam bg-brand-lightGray rounded-3xl overflow-hidden group border border-gray-100 transition-all duration-300">
+                    <div class="relative overflow-hidden h-72">
+                        <img src="https://images.unsplash.com/photo-1621543310700-1c95ee1bfa54?auto=format&fit=crop&w=600&q=80" alt="Kemeja PDH Universitas Gadjah Mada" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='https://placehold.co/600x400/000000/FFFFFF?text=PDH+Kemeja'">
+                        <div class="absolute inset-0 bg-brand-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6 text-white">
+                            <span class="text-xs text-brand-orange uppercase font-bold tracking-wider mb-1">Seragam / PDH</span>
+                            <h4 class="font-outfit font-bold text-lg">Kemeja PDH Mahasiswa</h4>
+                            <p class="text-xs text-gray-300 mt-2">Bahan American Drill premium dengan detail bordir komputer rapi.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Port 3: Merch -->
+                <div class="portfolio-item merch bg-brand-lightGray rounded-3xl overflow-hidden group border border-gray-100 transition-all duration-300">
+                    <div class="relative overflow-hidden h-72">
+                        <img src="https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=600&q=80" alt="Tote Bag Kanvas Custom" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='https://placehold.co/600x400/000000/FFFFFF?text=Tote+Bag+Custom'">
+                        <div class="absolute inset-0 bg-brand-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6 text-white">
+                            <span class="text-xs text-brand-orange uppercase font-bold tracking-wider mb-1">Merchandise</span>
+                            <h4 class="font-outfit font-bold text-lg">Tote Bag Event Kantor</h4>
+                            <p class="text-xs text-gray-300 mt-2">Bahan canvas tebal dengan sablon custom full color untuk gift souvenir.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Port 4: Beforeafter -->
+                <div class="portfolio-item beforeafter bg-brand-lightGray rounded-3xl overflow-hidden group border border-gray-100 transition-all duration-300">
+                    <div class="relative overflow-hidden h-72">
+                        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=600&q=80" alt="Before After Desain" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='https://placehold.co/600x400/000000/FFFFFF?text=Before+After+Desain'">
+                        <div class="absolute inset-0 bg-brand-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6 text-white">
+                            <span class="text-xs text-brand-orange uppercase font-bold tracking-wider mb-1">Before-After Desain</span>
+                            <h4 class="font-outfit font-bold text-lg">Sketsa Desain ke Hasil Sablon</h4>
+                            <p class="text-xs text-gray-300 mt-2">Proses digitalisasi gambar kasar pelanggan menjadi master vector beresolusi tinggi siap sablon.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Port 5: Kaos -->
+                <div class="portfolio-item kaos bg-brand-lightGray rounded-3xl overflow-hidden group border border-gray-100 transition-all duration-300">
+                    <div class="relative overflow-hidden h-72">
+                        <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=600&q=80" alt="Kaos Custom Distro" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='https://placehold.co/600x400/000000/FFFFFF?text=Kaos+Distro+Custom'">
+                        <div class="absolute inset-0 bg-brand-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6 text-white">
+                            <span class="text-xs text-brand-orange uppercase font-bold tracking-wider mb-1">Kaos Custom</span>
+                            <h4 class="font-outfit font-bold text-lg">Kaos Sablon Distro Clothing</h4>
+                            <p class="text-xs text-gray-300 mt-2">Desain artwork modern kualitas premium siap dipasarkan.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Port 6: Merch -->
+                <div class="portfolio-item merch bg-brand-lightGray rounded-3xl overflow-hidden group border border-gray-100 transition-all duration-300">
+                    <div class="relative overflow-hidden h-72">
+                        <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=600&q=80" alt="Mug Souvenir Kantor" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='https://placehold.co/600x400/000000/FFFFFF?text=Mug+Custom'">
+                        <div class="absolute inset-0 bg-brand-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6 text-white">
+                            <span class="text-xs text-brand-orange uppercase font-bold tracking-wider mb-1">Merchandise</span>
+                            <h4 class="font-outfit font-bold text-lg">Mug Kado Pernikahan & Seminar</h4>
+                            <p class="text-xs text-gray-300 mt-2">Mug keramik sablon sublimasi tahan luntur dengan kotak kemasan mika.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SOCIAL MEDIA / FEED LIVE DEMO -->
+    <section class="py-24 bg-brand-lightGray border-t border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <div class="lg:col-span-4 space-y-6">
+                    <span class="text-xs uppercase font-extrabold tracking-widest text-brand-orange bg-brand-orange/10 px-3 py-1.5 rounded-full">Integrasi Media Sosial</span>
+                    <h2 class="font-outfit font-extrabold text-3xl sm:text-4xl">Ikuti Keseruan Produksi Kami</h2>
+                    <p class="text-gray-600 text-sm sm:text-base">
+                        Kami rajin membagikan video proses produksi, review kualitas sablon, serta update katalog produk terbaru melalui Instagram & TikTok resmi kami. Yuk follow agar tidak ketinggalan tren apparel ter-update!
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="https://instagram.com/hayzaapparel_konveksi" target="_blank" class="w-12 h-12 bg-white hover:bg-brand-orange text-brand-black hover:text-white rounded-2xl flex items-center justify-center text-xl transition-all duration-300 border border-gray-200 shadow-sm">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="https://tiktok.com/@hayzaapparel_konveksi" target="_blank" class="w-12 h-12 bg-white hover:bg-brand-orange text-brand-black hover:text-white rounded-2xl flex items-center justify-center text-xl transition-all duration-300 border border-gray-200 shadow-sm">
+                            <i class="fa-brands fa-tiktok"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Feed Items Grid -->
+                <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <!-- Feed Card 1: Instagram mockup style -->
+                    <div class="bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-100">
+                        <div class="p-4 flex items-center justify-between border-b border-gray-50">
+                            <div class="flex items-center gap-2">
+                                <div class="w-8 h-8 rounded-full bg-brand-orange text-white flex items-center justify-center font-bold text-xs">H</div>
+                                <span class="text-xs font-bold">hayzaapparel_konveksi</span>
+                            </div>
+                            <span class="text-xs text-brand-orange font-semibold">Instagram</span>
+                        </div>
+                        <div class="relative h-64 bg-gray-200">
+                            <!-- Visual placeholder showing mock screen with play icon representing a video of production -->
+                            <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=400&q=80" alt="IG Post" class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-brand-black/30 flex items-center justify-center">
+                                <span class="w-12 h-12 bg-white/90 rounded-full flex items-center justify-center text-brand-orange text-lg shadow-lg cursor-pointer hover:scale-110 transition-transform"><i class="fa-solid fa-play ml-1"></i></span>
+                            </div>
+                        </div>
+                        <div class="p-4">
+                            <p class="text-xs text-gray-600 line-clamp-2">"Hasil cetakan DTF rapi presisi & elastis di kaos Combed 30s. Siap kirim untuk seragam event akhir pekan!"</p>
+                        </div>
+                    </div>
+
+                    <!-- Feed Card 2: TikTok mockup style -->
+                    <div class="bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-100">
+                        <div class="p-4 flex items-center justify-between border-b border-gray-50">
+                            <div class="flex items-center gap-2">
+                                <div class="w-8 h-8 rounded-full bg-brand-black text-white flex items-center justify-center font-bold text-xs">H</div>
+                                <span class="text-xs font-bold">hayzaapparel_konveksi</span>
+                            </div>
+                            <span class="text-xs text-gray-500 font-semibold">TikTok</span>
+                        </div>
+                        <div class="relative h-64 bg-gray-200">
+                            <img src="https://images.unsplash.com/photo-1513346038380-2a83b44599be?auto=format&fit=crop&w=400&q=80" alt="TikTok Video" class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-brand-black/30 flex items-center justify-center">
+                                <span class="w-12 h-12 bg-brand-orange/95 rounded-full flex items-center justify-center text-white text-lg shadow-lg cursor-pointer hover:scale-110 transition-transform"><i class="fa-solid fa-play ml-1"></i></span>
+                            </div>
+                        </div>
+                        <div class="p-4">
+                            <p class="text-xs text-gray-600 line-clamp-2">"Behind the scenes proses cetak manual plastisol di workshop Berbah Sleman. Super presisi! 🛠️✨"</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="text-xs uppercase font-extrabold tracking-widest text-brand-orange bg-brand-orange/10 px-3 py-1.5 rounded-full">Kepuasan Pelanggan</span>
+                <h2 class="font-outfit font-extrabold text-3xl sm:text-4xl">Apa Kata Mereka Tentang Kami?</h2>
+                <p class="text-gray-600 font-light text-sm sm:text-base">Kualitas jahit yang presisi dan sablon tahan lama selalu menjadi fokus utama kepuasan klien kami.</p>
+            </div>
+
+            <!-- Testimonials Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- Testimonial 1 -->
+                <div class="bg-brand-lightGray p-8 rounded-3xl border border-gray-100 flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <div class="flex text-yellow-400 gap-1 text-sm">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-sm text-gray-600 leading-relaxed italic">"Pesan kaos custom komunitas di Hayzakreatif puas banget. Pelayanan adminnya super ramah & solutif saat konsultasi desain. Proses sablon rapi banget dan pengerjaan cepat."</p>
+                    </div>
+                    <div class="flex items-center gap-4 pt-4 border-t border-gray-200">
+                        <div class="w-10 h-10 rounded-full bg-brand-orange text-white flex items-center justify-center font-bold text-xs">AH</div>
+                        <div>
+                            <span class="block text-sm font-bold text-gray-800">Andika Hermawan</span>
+                            <span class="block text-xs text-gray-500">Ketua Komunitas Motor Jogja</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-brand-lightGray p-8 rounded-3xl border border-gray-100 flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <div class="flex text-yellow-400 gap-1 text-sm">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-sm text-gray-600 leading-relaxed italic">"Bahan kain kaos Cotton Combed 30s-nya beneran premium, adem banget dipake buat event seharian. Sablon DTF-nya juga mantap warnanya cerah dan lentur. Bakal langganan terus!"</p>
+                    </div>
+                    <div class="flex items-center gap-4 pt-4 border-t border-gray-200">
+                        <div class="w-10 h-10 rounded-full bg-brand-orange text-white flex items-center justify-center font-bold text-xs">RS</div>
+                        <div>
+                            <span class="block text-sm font-bold text-gray-800">Riana Safitri</span>
+                            <span class="block text-xs text-gray-500">Owner UMKM Fashion & Souvenir</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-brand-lightGray p-8 rounded-3xl border border-gray-100 flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <div class="flex text-yellow-400 gap-1 text-sm">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-sm text-gray-600 leading-relaxed italic">"Saya buat kemeja kerja PDH sebanyak 40 pcs, hasilnya bordir komputernya rapi banget, pola jahitan pas nyaman dipakai staf kantor kami. Recommended convection di Sleman!"</p>
+                    </div>
+                    <div class="flex items-center gap-4 pt-4 border-t border-gray-200">
+                        <div class="w-10 h-10 rounded-full bg-brand-orange text-white flex items-center justify-center font-bold text-xs">WN</div>
+                        <div>
+                            <span class="block text-sm font-bold text-gray-800">Wahyu Nugroho</span>
+                            <span class="block text-xs text-gray-500">Direktur Operasional PT Sinergi Sukses</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ ACCORDION SECTION -->
+    <section id="faq" class="py-24 bg-brand-lightGray border-t border-gray-200">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="text-xs uppercase font-extrabold tracking-widest text-brand-orange bg-brand-orange/10 px-3 py-1.5 rounded-full">FAQ</span>
+                <h2 class="font-outfit font-extrabold text-3xl sm:text-4xl">Pertanyaan yang Sering Diajukan</h2>
+                <p class="text-gray-600 font-light text-sm sm:text-base">Membantu menghemat waktu Anda, berikut rangkuman informasi dasar mengenai sistem pemesanan kami.</p>
+            </div>
+
+            <div class="space-y-4" id="faqAccordion">
+                
+                <!-- FAQ Item 1 -->
+                <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden shadow-sm">
+                    <button class="w-full text-left px-6 py-5 font-outfit font-bold text-base sm:text-lg flex justify-between items-center text-brand-black hover:text-brand-orange transition-colors focus:outline-none" onclick="toggleFaq(1)">
+                        <span>Apakah bisa memesan kaos custom dengan jumlah satuan?</span>
+                        <i id="faqIcon-1" class="fa-solid fa-chevron-down text-brand-orange transition-transform duration-300"></i>
+                    </button>
+                    <div id="faqContent-1" class="hidden px-6 pb-5 text-sm text-gray-600 border-t border-gray-50 pt-3 leading-relaxed">
+                        Tentu saja bisa! Hayza Apparel melayani pembuatan kaos custom sablon satuan (tanpa minimal order) maupun pesanan dalam jumlah partai besar dengan harga grosir yang jauh lebih terjangkau.
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden shadow-sm">
+                    <button class="w-full text-left px-6 py-5 font-outfit font-bold text-base sm:text-lg flex justify-between items-center text-brand-black hover:text-brand-orange transition-colors focus:outline-none" onclick="toggleFaq(2)">
+                        <span>Bahan kaos apa saja yang disediakan di Hayzakreatif?</span>
+                        <i id="faqIcon-2" class="fa-solid fa-chevron-down text-brand-orange transition-transform duration-300"></i>
+                    </button>
+                    <div id="faqContent-2" class="hidden px-6 pb-5 text-sm text-gray-600 border-t border-gray-50 pt-3 leading-relaxed">
+                        Kami menyediakan bahan kaos standar distro premium yang paling populer, yaitu Cotton Combed 20s, 24s, dan 30s. Bahan ini terbukti sangat nyaman, adem saat dipakai di cuaca panas, serta menyerap keringat dengan baik.
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden shadow-sm">
+                    <button class="w-full text-left px-6 py-5 font-outfit font-bold text-base sm:text-lg flex justify-between items-center text-brand-black hover:text-brand-orange transition-colors focus:outline-none" onclick="toggleFaq(3)">
+                        <span>Bagaimana proses desain jika saya belum memiliki file siap cetak?</span>
+                        <i id="faqIcon-3" class="fa-solid fa-chevron-down text-brand-orange transition-transform duration-300"></i>
+                    </button>
+                    <div id="faqContent-3" class="hidden px-6 pb-5 text-sm text-gray-600 border-t border-gray-50 pt-3 leading-relaxed">
+                        Tidak perlu khawatir! Tim desainer grafis kami siap membantu Anda membuat konsep atau merapikan sketsa kasar yang Anda miliki hingga menjadi desain master vector siap sablon secara gratis untuk minimal jumlah pemesanan tertentu.
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden shadow-sm">
+                    <button class="w-full text-left px-6 py-5 font-outfit font-bold text-base sm:text-lg flex justify-between items-center text-brand-black hover:text-brand-orange transition-colors focus:outline-none" onclick="toggleFaq(4)">
+                        <span>Berapa lama estimasi waktu proses produksi di sini?</span>
+                        <i id="faqIcon-4" class="fa-solid fa-chevron-down text-brand-orange transition-transform duration-300"></i>
+                    </button>
+                    <div id="faqContent-4" class="hidden px-6 pb-5 text-sm text-gray-600 border-t border-gray-50 pt-3 leading-relaxed">
+                        Waktu pengerjaan berkisar antara 3 - 7 hari kerja tergantung dari jumlah antrean produksi, banyaknya pesanan, serta jenis produk. Kami selalu berusaha menyelesaikan tepat waktu dan akan memberikan estimasi tanggal jadi secara transparan di awal transaksi.
+                    </div>
+                </div>
+
+                <!-- FAQ Item 5 -->
+                <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden shadow-sm">
+                    <button class="w-full text-left px-6 py-5 font-outfit font-bold text-base sm:text-lg flex justify-between items-center text-brand-black hover:text-brand-orange transition-colors focus:outline-none" onclick="toggleFaq(5)">
+                        <span>Apakah Hayzakreatif melayani pengiriman di luar wilayah Sleman/Jogja?</span>
+                        <i id="faqIcon-5" class="fa-solid fa-chevron-down text-brand-orange transition-transform duration-300"></i>
+                    </button>
+                    <div id="faqContent-5" class="hidden px-6 pb-5 text-sm text-gray-600 border-t border-gray-50 pt-3 leading-relaxed">
+                        Ya, tentu saja. Meskipun workshop fisik kami berlokasi di Berbah, Sleman, Yogyakarta, kami telah melayani pemesanan online dan mengirimkan hasil produksi ke berbagai wilayah kota besar di seluruh pelosok Indonesia menggunakan kurir logistik terpercaya (JNE, J&T, POS, Wahana, Cargo).
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- KONTAK & LOKASI SECTION -->
+    <section id="kontak" class="py-24 bg-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                
+                <!-- Left Column: Alamat & Social Media Info -->
+                <div class="lg:col-span-5 space-y-8">
+                    <div class="space-y-4">
+                        <span class="text-xs uppercase font-extrabold tracking-widest text-brand-orange bg-brand-orange/10 px-3 py-1.5 rounded-full">Informasi Kontak</span>
+                        <h2 class="font-outfit font-extrabold text-3xl sm:text-4xl">Silahkan Hubungi Workshop Kami</h2>
+                        <p class="text-gray-600 font-light text-sm sm:text-base leading-relaxed">Kami sangat terbuka untuk Anda yang ingin berdiskusi secara offline, melihat langsung contoh catalog bahan, maupun bertransaksi secara digital.</p>
+                    </div>
+
+                    <div class="space-y-6">
+                        <!-- Alamat -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-2xl bg-brand-orange/10 flex items-center justify-center text-brand-orange shrink-0">
+                                <i class="fa-solid fa-map-location-dot text-lg"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-outfit font-bold text-sm text-gray-400 uppercase tracking-wider">Alamat Workshop</h4>
+                                <p class="text-sm font-semibold text-gray-800 mt-1">Kemasan RT 03/19 Sendangtirto Berbah Sleman Yogyakarta</p>
+                            </div>
+                        </div>
+
+                        <!-- WhatsApp CS -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-2xl bg-brand-orange/10 flex items-center justify-center text-brand-orange shrink-0">
+                                <i class="fa-solid fa-phone text-lg"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-outfit font-bold text-sm text-gray-400 uppercase tracking-wider">WhatsApp Customer Service</h4>
+                                <p class="text-sm font-bold text-gray-800 mt-1">085640820153</p>
+                            </div>
+                        </div>
+
+                        <!-- Instagram & TikTok -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-2xl bg-brand-orange/10 flex items-center justify-center text-brand-orange shrink-0">
+                                <i class="fa-solid fa-share-nodes text-lg"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-outfit font-bold text-sm text-gray-400 uppercase tracking-wider">Media Sosial Resmi</h4>
+                                <div class="flex gap-4 mt-2">
+                                    <a href="https://instagram.com/hayzaapparel_konveksi" target="_blank" class="text-gray-700 hover:text-brand-orange font-bold text-sm transition-colors flex items-center gap-1.5">
+                                        <i class="fa-brands fa-instagram text-base"></i> @hayzaapparel_konveksi
+                                    </a>
+                                    <a href="https://tiktok.com/@hayzaapparel_konveksi" target="_blank" class="text-gray-700 hover:text-brand-orange font-bold text-sm transition-colors flex items-center gap-1.5">
+                                        <i class="fa-brands fa-tiktok text-base"></i> @hayzaapparel_konveksi
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CTA Direct Button -->
+                    <div class="pt-4">
+                        <a href="https://wa.me/6285640820153?text=Halo%20Hayzakreatif,%20saya%20tertarik%20melakukan%20pemesanan%20kaos/seragam%20custom.%20Bisa%20bantu%3F" target="_blank" 
+                           class="inline-flex items-center gap-3 bg-brand-orange hover:bg-brand-orangeDark text-white px-8 py-4 rounded-2xl font-bold text-base transition-all duration-300 custom-shadow transform hover:-translate-y-1">
+                            <i class="fa-brands fa-whatsapp text-xl"></i> Chat Fast-Respon via WA
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column: Google Maps Location -->
+                <div class="lg:col-span-7 bg-brand-lightGray p-4 rounded-3xl border border-gray-200">
+                    <!-- Responsive Iframe Wrapper -->
+                    <div class="relative w-full h-96 lg:h-full rounded-2xl overflow-hidden shadow-sm">
+                        <!-- Google Maps Iframe showing Sleman Yogyakarta Berbah coordinates -->
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15810.749008277253!2d110.4357388!3d-7.8228965!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a50ba1e0eb7e3%3A0xc39f9bba97e33552!2sSendangtirto%2C%20Berbah%2C%20Sleman%20Regency%2C%20Special%20Region%20of%20Yogyakarta!5e0!3m2!1sen!2sid!4v1700000000000!5m2!1sen!2sid" 
+                            class="absolute inset-0 w-full h-full border-0 rounded-2xl"
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-brand-black text-white pt-16 pb-12 border-t border-brand-darkGray">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                
+                <!-- Footer Info -->
+                <div class="space-y-4 md:col-span-2">
+                    <div class="flex items-center gap-2">
+                        <div class="w-10 h-10 rounded-lg bg-brand-orange flex items-center justify-center font-outfit font-extrabold text-xl text-white transform rotate-3">
+                            H
+                        </div>
+                        <span class="font-outfit font-extrabold text-xl tracking-wider">HAYZAKREATIF</span>
+                    </div>
+                    <p class="text-sm text-gray-400 max-w-sm leading-relaxed">
+                        Pusat konveksi pembuatan custom kaos, seragam instansi, kaos komunitas, mug custom, dan merchandise berkualitas premium di Berbah, Sleman, Yogyakarta. Bisa order satuan maupun partai besar.
+                    </p>
+                    <div class="flex gap-3">
+                        <a href="https://instagram.com/hayzaapparel_konveksi" target="_blank" class="w-10 h-10 bg-brand-darkGray hover:bg-brand-orange rounded-xl flex items-center justify-center transition-colors text-gray-300 hover:text-white">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="https://tiktok.com/@hayzaapparel_konveksi" target="_blank" class="w-10 h-10 bg-brand-darkGray hover:bg-brand-orange rounded-xl flex items-center justify-center transition-colors text-gray-300 hover:text-white">
+                            <i class="fa-brands fa-tiktok"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="space-y-4">
+                    <h4 class="font-outfit font-bold text-sm text-gray-300 uppercase tracking-widest">Tautan Navigasi</h4>
+                    <ul class="text-sm text-gray-400 space-y-2.5">
+                        <li><a href="#home" class="hover:text-brand-orange transition-colors">Home</a></li>
+                        <li><a href="#layanan" class="hover:text-brand-orange transition-colors">Katalog Layanan</a></li>
+                        <li><a href="#tentang" class="hover:text-brand-orange transition-colors">Tentang Kami</a></li>
+                        <li><a href="#portofolio" class="hover:text-brand-orange transition-colors">Portofolio</a></li>
+                        <li><a href="#faq" class="hover:text-brand-orange transition-colors">FAQ</a></li>
+                        <li><a href="#kontak" class="hover:text-brand-orange transition-colors">Kontak Kami</a></li>
+                    </ul>
+                </div>
+
+                <!-- Office Hours -->
+                <div class="space-y-4">
+                    <h4 class="font-outfit font-bold text-sm text-gray-300 uppercase tracking-widest">Jam Operasional</h4>
+                    <ul class="text-sm text-gray-400 space-y-2.5">
+                        <li class="flex justify-between"><span>Senin - Jumat:</span> <span class="text-white font-semibold">08.00 - 17.00</span></li>
+                        <li class="flex justify-between"><span>Sabtu:</span> <span class="text-white font-semibold">08.00 - 15.00</span></li>
+                        <li class="flex justify-between"><span>Minggu / Libur:</span> <span class="text-brand-orange font-bold">Tutup</span></li>
+                    </ul>
+                    <div class="pt-4 border-t border-brand-darkGray">
+                        <span class="block text-xs text-gray-400">Pemesanan Online:</span>
+                        <span class="block text-xs text-white font-bold">Buka 24 Jam Nonstop via Chat WhatsApp</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="border-t border-brand-darkGray pt-8 text-center text-xs text-gray-500 flex flex-col sm:flex-row justify-between items-center gap-4">
+                <p>&copy; 2026 Hayzakreatif Apparel. Hak Cipta Dilindungi Undang-Undang.</p>
+                <div class="flex gap-6">
+                    <a href="#home" class="hover:text-white transition-colors">Syarat & Ketentuan</a>
+                    <a href="#home" class="hover:text-white transition-colors">Kebijakan Privasi</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FLOATING WHATSAPP CHATBUBBLE WIDGET -->
+    <div class="fixed bottom-6 right-6 z-50 flex flex-col items-end gap-3">
+        
+        <!-- Welcome Chat Box (Toggling on page-load or button action) -->
+        <div id="waChatBox" class="bg-white rounded-3xl shadow-2xl border border-gray-100 p-5 w-72 sm:w-80 hidden transform scale-95 transition-all duration-300 relative">
+            <!-- Close Button -->
+            <button onclick="toggleWaWidget()" class="absolute top-4 right-4 text-gray-400 hover:text-brand-black focus:outline-none">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+
+            <!-- Chat Header -->
+            <div class="flex items-center gap-3 pb-3 border-b border-gray-100">
+                <div class="relative w-10 h-10 rounded-full bg-brand-orange text-white flex items-center justify-center font-bold text-sm shrink-0">
+                    H
+                    <span class="absolute bottom-0 right-0 w-3 h-3 bg-green-500 border-2 border-white rounded-full"></span>
+                </div>
+                <div>
+                    <h5 class="text-sm font-bold text-gray-800">CS Hayzakreatif</h5>
+                    <span class="text-[10px] text-green-500 font-semibold flex items-center gap-1">
+                        <span class="w-1.5 h-1.5 bg-green-500 rounded-full animate-ping"></span> Online - Siap Membantu
+                    </span>
+                </div>
+            </div>
+
+            <!-- Chat Content Mockup -->
+            <div class="py-4 space-y-2">
+                <div class="bg-gray-100 p-3 rounded-2xl rounded-tl-none text-xs text-gray-700 max-w-[85%]">
+                    Halo! Ada yang bisa kami bantu? Butuh custom kaos, seragam, atau merchandise hari ini? 😊
+                </div>
+                <div class="bg-brand-orange/10 p-3 rounded-2xl rounded-tr-none text-xs text-brand-orange max-w-[85%] ml-auto text-right">
+                    Saya ingin tanya-tanya model bahan dan harga dong kak.
+                </div>
+            </div>
+
+            <!-- Action Button -->
+            <a href="https://wa.me/6285640820153?text=Halo%20Hayzakreatif,%20saya%20tertarik%20bertanya%20dan%20membuat%20custom%20apparel." target="_blank"
+               class="w-full bg-[#25D366] hover:bg-[#20ba5a] text-white py-3 rounded-2xl font-bold text-sm text-center flex items-center justify-center gap-2 shadow-lg transition-colors">
+                <i class="fa-brands fa-whatsapp text-lg"></i> Mulai Obrolan Chat
+            </a>
+        </div>
+
+        <!-- Main Pulsing Trigger Button -->
+        <button id="waTriggerBtn" onclick="toggleWaWidget()" class="w-16 h-16 bg-[#25D366] hover:bg-[#20ba5a] text-white rounded-full flex items-center justify-center shadow-2xl transition-all duration-300 transform hover:scale-110 relative group" aria-label="WhatsApp Chat">
+            <span class="absolute inset-0 w-full h-full bg-[#25D366]/40 rounded-full animate-ping -z-10 group-hover:hidden"></span>
+            <i class="fa-brands fa-whatsapp text-3xl"></i>
+        </button>
+    </div>
+
+    <!-- JAVASCRIPT LOGIC -->
+    <script>
+        // Toggle Mobile Menu Drawer
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu on click link
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Toggle Floating WhatsApp Chat Widget
+        function toggleWaWidget() {
+            const chatBox = document.getElementById('waChatBox');
+            chatBox.classList.toggle('hidden');
+        }
+
+        // Live Price Estimator Calculation
+        const prodSelect = document.getElementById('prodSelect');
+        const prodQty = document.getElementById('prodQty');
+        const estimatedTotalText = document.getElementById('estimatedTotal');
+
+        function calculateEstimate() {
+            const selectedOption = prodSelect.options[prodSelect.selectedIndex];
+            const basePrice = parseInt(selectedOption.getAttribute('data-price')) || 0;
+            const quantity = parseInt(prodQty.value) || 0;
+
+            // Simple tiered pricing discounts
+            let discountMultiplier = 1.0;
+            if (quantity >= 100) {
+                discountMultiplier = 0.80; // 20% discount for bulk
+            } else if (quantity >= 50) {
+                discountMultiplier = 0.85; // 15% discount
+            } else if (quantity >= 24) {
+                discountMultiplier = 0.90; // 10% discount
+            } else if (quantity >= 12) {
+                discountMultiplier = 0.95; // 5% discount
+            }
+
+            const total = Math.round(basePrice * quantity * discountMultiplier);
+            
+            // Format to Rupiah
+            estimatedTotalText.innerText = new Intl.NumberFormat('id-ID', {
+                style: 'currency',
+                currency: 'IDR',
+                maximumFractionDigits: 0
+            }).format(total);
+        }
+
+        // Add event listeners to input elements for real-time update
+        prodSelect.addEventListener('change', calculateEstimate);
+        prodQty.addEventListener('input', calculateEstimate);
+
+        // Send Order via WhatsApp compiler
+        function sendOrderWhatsApp() {
+            const product = prodSelect.value;
+            const qty = prodQty.value;
+            const variation = document.getElementById('variationSelect').value;
+            const detail = document.getElementById('designDetail').value || 'Tidak ada catatan khusus.';
+            const estimatedTotal = estimatedTotalText.innerText;
+
+            const textTemplate = `Halo Hayzakreatif,\n\nSaya ingin membuat estimasi pemesanan melalui website:\n- *Produk*: ${product}\n- *Jumlah*: ${qty} Pcs\n- *Tipe Sablon/Bordir*: ${variation}\n- *Detail Catatan*: ${detail}\n- *Estimasi Total*: ${estimatedTotal}\n\nApakah bisa bantu info proses desain dan pembayarannya? Terima kasih!`;
+            
+            const encodedText = encodeURIComponent(textTemplate);
+            const waUrl = `https://wa.me/6285640820153?text=${encodedText}`;
+            window.open(waUrl, '_blank');
+        }
+
+        // Portfolio Filter Logic
+        function filterPortfolio(category) {
+            // Update Active button state styles
+            const buttons = document.querySelectorAll('.port-filter-btn');
+            buttons.forEach(btn => {
+                btn.classList.remove('bg-brand-black', 'text-white');
+                btn.classList.add('bg-brand-lightGray', 'text-gray-600', 'hover:bg-brand-orange', 'hover:text-white');
+            });
+
+            // Target correct active button
+            event.target.classList.add('bg-brand-black', 'text-white');
+            event.target.classList.remove('bg-brand-lightGray', 'text-gray-600', 'hover:bg-brand-orange', 'hover:text-white');
+
+            // Toggle items
+            const items = document.querySelectorAll('.portfolio-item');
+            items.forEach(item => {
+                if (category === 'all' || item.classList.contains(category)) {
+                    item.classList.remove('hidden');
+                } else {
+                    item.classList.add('hidden');
+                }
+            });
+        }
+
+        // Accordion FAQ Toggle
+        function toggleFaq(id) {
+            const content = document.getElementById(`faqContent-${id}`);
+            const icon = document.getElementById(`faqIcon-${id}`);
+
+            if (content.classList.contains('hidden')) {
+                content.classList.remove('hidden');
+                icon.classList.add('rotate-180');
+            } else {
+                content.classList.add('hidden');
+                icon.classList.remove('rotate-180');
+            }
+        }
+
+        // Auto show WA greeting widget after 6 seconds delay
+        window.onload = function() {
+            calculateEstimate(); // Run initial calculation on page load
+            setTimeout(() => {
+                const chatBox = document.getElementById('waChatBox');
+                if (chatBox.classList.contains('hidden')) {
+                    chatBox.classList.remove('hidden');
+                }
+            }, 6000);
+        }
+    </script>
+</body>
+</html>
